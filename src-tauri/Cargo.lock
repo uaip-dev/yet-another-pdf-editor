@@ -5821,7 +5821,7 @@ dependencies = [
 
 [[package]]
 name = "yet-another-pdf-editor"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "chrono",
  "getrandom 0.4.3",

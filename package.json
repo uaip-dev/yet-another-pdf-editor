@@ -1,6 +1,6 @@
 {
   "name": "yet-another-pdf-editor",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Yet Another PDF Editor — lightweight open-source PDF viewer and editor",
   "type": "module",
   "scripts": {
